@@ -1,0 +1,549 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@100;300;400;500;600;700;800;900&display&family=Anton&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+     box-sizing: border-box; 
+}
+html,body{
+    min-height: 100%;
+    width: 100%;
+    background-color: #f8fafc;
+}
+a{
+    text-decoration: none;
+    color: #1e293b;
+} 
+
+
+.mainNav{
+    width: 100%;
+   margin: 0px;
+    height: 40px;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 10px;
+    padding-left: 100px;
+    display: flex;
+    
+}
+.mainNav dropdown{
+     margin-left: auto;
+    display: flex;
+    align-items: center;
+   
+}
+.mainNavPara{
+    margin-left: 0px;
+}
+.mainNav a{
+    color:#ffffff;
+}
+
+/* Tablet responsive */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .mainNav {
+        width: 100%;
+        height: auto;
+        min-height: 45px;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .mainNav p {
+        font-size: 12px;
+    }
+
+    .mainNav .dropdown {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+    }
+
+    .mainNavPara {
+        margin-left: 0;
+    }
+
+    .mainNav a {
+        font-size: 12px;
+    }
+
+    .dropdown-list {
+        min-width: 160px;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 767px) {
+
+    .mainNav {
+        width: 100%;
+        height: auto;
+        padding: 10px 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* Contact Information */
+
+    .mainNav > div:first-child {
+        width: 100%;
+        text-align: center;
+    }
+
+    .mainNav > div:first-child p {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .mainNav > div:first-child span {
+        display: block;
+    }
+
+    /* Country and Social Icons */
+
+    .mainNav .dropdown {
+        width: 100%;
+        margin-left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .mainNavPara {
+        margin-left: 0;
+    }
+
+    .mainNav a {
+        font-size: 12px;
+    }
+
+    .mainNav .dropdown > a {
+        margin: 0;
+    }
+
+    /* Country Dropdown */
+
+    .dropdown-list {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 180px;
+        z-index: 999;
+        background-color: #ffffff;
+    }
+
+    .dropdown-list li {
+        padding: 8px 12px;
+    }
+
+}
+
+ 
+/* Navbar */
+
+.Navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 80px;
+    background-color: #ffffff;
+}
+
+/* Logo */
+.logoBox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2px;
+    margin-left: 20px;
+}
+.logoBox img{
+   border-radius: 100%;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+  
+}
+
+.logoBox h6 {
+   
+    font-family: poppins;
+    /* line-height: 1.4; */
+    letter-spacing: .3px;
+    color: #2563eb;
+    /* white-space: nowrap; */
+   
+}
+
+/* IMPORTANT: Second div */
+
+.Navbar > div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* All buttons */
+
+.Navbar button {
+    border-radius: 20px;
+    padding: 8px 10px;
+    margin: 0;
+    border: none;
+    background-color: #ffffff;
+    color: #1e293b;
+    font-family: poppins;
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.Navbar .buttonHome {
+    background-color:  #2563eb;
+    width: 100px;
+}
+
+.Navbar .buttonHome a {
+    color: #ffffff;
+}
+
+/* Medicines Dropdown */
+
+.dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.medicineBtn {
+    display: block;
+    padding: 10px;
+    color: #1e293b;
+    font-family: poppins;
+    white-space: nowrap;
+   
+}
+
+/* Dropdown list */
+
+.dropdown-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 250px;
+    background: white;
+    padding: 10px;
+    list-style: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    z-index: 999;
+   
+}
+
+.dropdown:hover .dropdown-list {
+    display: block;
+}
+
+.dropdown-list li a {
+    display: block;
+    padding: 12px 15px;
+     color: #036468;
+    
+    text-decoration: none;
+}
+
+.dropdown-list li a:hover {
+    background:  #2563eb;
+    color: white;
+    border-radius: 5px;
+}
+
+
+
+/* Main Medicines Dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+.medicineBtn {
+    display: block;
+    padding: 10px;
+    font-family: poppins;
+     font-size: 14px;
+}
+
+/* First Level List */
+
+.dropdown-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 250px;
+    background: white;
+    padding: 10pxpx;
+    list-style: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    z-index: 999;
+    
+}
+
+.dropdown:hover > .dropdown-list {
+    display: block;
+}
+
+/* Second Level List */
+
+.submenu {
+    position: relative;
+}
+
+.submenu-list {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 230px;
+    background: white;
+    padding: 10px;
+    list-style: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+/* Individual Hover */
+
+.submenu:hover > .submenu-list {
+    display: block;
+}
+
+/* All Links */
+
+.dropdown-list li a,
+.submenu-list li a {
+    display: block;
+    padding: 12px 10px;
+    color: #1e293b;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 14px;
+}
+
+.dropdown-list li a:hover,
+.submenu-list li a:hover {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 5px;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+   ========================= */
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .Navbar {
+        width: 100%;
+        height: auto;
+        min-height: 80px;
+        padding: 10px 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .logoBox {
+        margin-left: 0;
+    }
+
+    .logoBox img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .logoBox h6 {
+        font-size: 13px;
+    }
+
+    .Navbar > div:last-child,
+    .Navbar .navMenu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 2px;
+        width: 100%;
+    }
+
+    .Navbar button {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .medicineBtn {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .dropdown-list {
+        width: 220px;
+        max-height: 350px;
+        overflow-y: auto;
+    }
+
+    .submenu-list {
+        width: 210px;
+        max-height: 300px;
+        overflow-y: auto;
+    }
+
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media screen and (max-width: 767px) {
+
+    .Navbar {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    /* Logo */
+
+    .logoBox {
+        margin-left: 0;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .logoBox img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logoBox h6 {
+        font-size: 15px;
+    }
+
+    /* Navigation Menu */
+
+    .Navbar > div:last-child,
+    .Navbar .navMenu {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+
+    /* All Buttons */
+
+    .Navbar button {
+        width: 100%;
+        text-align: left;
+        padding: 12px 15px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    .Navbar .buttonHome {
+        width: 100%;
+    }
+
+    /* Dropdown */
+
+    .dropdown {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .medicineBtn {
+        display: block;
+        width: 100%;
+        padding: 12px 15px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    /* First Level Dropdown */
+
+    .dropdown-list {
+        display: none;
+        position: static;
+        width: 100%;
+        max-height: 300px;
+        overflow-y: auto;
+        padding: 5px 10px;
+        box-shadow: none;
+        border-radius: 8px;
+        background-color: #f1f5f9;
+    }
+
+    .dropdown:hover > .dropdown-list {
+        display: block;
+    }
+
+    .dropdown-list li a {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    /* Second Level Dropdown */
+
+    .submenu {
+        position: relative;
+    }
+
+    .submenu-list {
+        display: none;
+        position: static;
+        width: 100%;
+        max-height: 250px;
+        overflow-y: auto;
+        padding: 5px;
+        margin-left: 10px;
+        background-color: #ffffff;
+        box-shadow: none;
+        border-radius: 5px;
+    }
+
+    .submenu:hover > .submenu-list {
+        display: block;
+    }
+
+    .submenu-list li a {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+}

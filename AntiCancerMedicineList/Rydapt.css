@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@100;300;400;500;600;700;800;900&display&family=Anton&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+     box-sizing: border-box; 
+}
+html,body{
+    min-height: 100%;
+    width: 100%;
+    background-color: #f8fafc;
+}
+a{
+    text-decoration: none;
+     color:#036468;
+} 
+.MainDivLeft{
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 50px;
+    gap:30px;
+}
+.HomeDiv{
+    gap:20px;
+    display:flex;
+    margin-bottom: 20px;
+    color:#777;
+}
+
+.medicineImage img{
+    width: 600px;
+    height: 400px;
+    overflow: hidden;
+    object-fit: cover;
+     transition: all 0.6s ease-in-out;
+}
+.medicineImage:hover img{
+  transform: scale(.6);
+}
+ 
+ 
+.RightSide{
+    width:600px;
+}
+.RightSide button{
+    border-radius: 20px;
+    background-color:#036468;
+    padding: 10px;
+    width:180px;
+    border:none;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.RightSide h3{
+    font-family: poppins;
+    color:#036468;
+    letter-spacing: .5px;
+    margin-top: 10px;
+}
+.RightSide p{
+    font-family: roboto;
+    line-height: 1.7;
+    color: #777;
+}
+
+.RightSide h4{
+    font-family: poppins;
+    color: #afa621;
+    letter-spacing: .5px;
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.medicineInfo h1{
+    font-family: poppins;
+    color:#036468;
+    letter-spacing: .5px;
+    margin-top: 10px;
+    text-align: center;
+}
+.MedicineData{
+    display: flex;
+    gap:30px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px; 
+}
+.MedicineData div{
+    width:170px;
+    height: 100px;
+    background-color: #ffffff;
+    margin-bottom: 80px;
+    border-radius: 15px;
+}
+.MedicineData i{
+   font-size:30px;
+    color:green;
+   margin-left: 30px;
+  padding:  20px;
+  padding-top: 15px;
+}
+.MedicineData p{
+    margin-left: 30px;
+    padding-left: 20px;
+ 
+}
+.MedicineData span{
+    margin-left: 30px;
+    padding-left: 20px;
+    color:#777;
+}
+
