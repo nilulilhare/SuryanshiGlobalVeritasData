@@ -942,7 +942,7 @@
                     <button>View Details</button>
                 </div>
             </div><div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/150 Mg Venlor-XR 150 Prolonged-Release Venlafaxine BP Capsules.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/Venlor150.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
                     <h5>Venlor-XR 150</h5>
@@ -1012,55 +1012,380 @@
                 </div>
             </div>
              <div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/500 Mg Azithromycin I.P. Tablets.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/LYCORIFT Minerals & Antioxidants Soft Gelatin Capsules.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
-                    <h5>Azithromycin IP</h5>
-                    <h4>krithrow 500</h4>
+                    <h5>Minerals & Antioxidants Soft Gelatin</h5>
+                    <h4>Lycorift Capsules</h4>
                     <button>View Details</button>
                 </div>
             </div>
                 
             <div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/500 Mg Azithromycin I.P. Tablets.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/200mg Prifenex Pirfenidone Tablets.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
-                    <h5>Azithromycin IP</h5>
-                    <h4>krithrow 500</h4>
+                    <h5>Pirfenidone Tablets</h5>
+                    <h4>Prifenex 200</h4>
                     <button>View Details</button>
                 </div>
             </div>
             <div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/500 Mg Azithromycin I.P. Tablets.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/Losanol Losartan Tablet.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
-                    <h5>Azithromycin IP</h5>
-                    <h4>krithrow 500</h4>
+                    <h5>Losartan Potassium Tablets</h5>
+                    <h4>Losanol</h4>
                     <button>View Details</button>
                 </div>
             </div>
             <div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/500 Mg Azithromycin I.P. Tablets.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/400mg Adenomac S Adenosyl Tablet.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
-                    <h5>Azithromycin IP</h5>
-                    <h4>krithrow 500</h4>
+                    <h5>S Adenosyl Tablet</h5>
+                    <h4>Adenomac 400</h4>
                     <button>View Details</button>
                 </div>
             </div><div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/500 Mg Azithromycin I.P. Tablets.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/50mg Lamez Lamotrigine Tablet.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
-                    <h5>Azithromycin IP</h5>
-                    <h4>krithrow 500</h4>
+                    <h5>Lamotrigine Tablet</h5>
+                    <h4>Lamez 50</h4>
                     <button>View Details</button>
                 </div>
             </div><div class="MedicineCards">
-                <div ><img src="../images/Pharmaceutical/500 Mg Azithromycin I.P. Tablets.jpg"></div>
+                <div ><img src="../images/Pharmaceutical/50 mg OPIPRAMOL DIHYDROCHLORIDE TABLETS.jpg"></div>
                 <div class="MedicineContent">
                     <p>Pharmaceutical Tablets</p>
-                    <h5>Azithromycin IP</h5>
-                    <h4>krithrow 500</h4>
+                    <h5>Opipramol Dihydrochloride </h5>
+                    <h4>Poipramol 50</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/20 Mg Atorniz-20 Gold Atorvastatin, Clopidogrel and Aspirin Capsules.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Gold Atorvastatin, Clopidogrel and Aspirin Capsules</h5>
+                    <h4>Atorniz-20</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/1 Mg X-VIR Entecavir I.P. Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Entecavir I.P.</h5>
+                    <h4>X-VIR</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/400 Mg PAZEQOL-400 PAZOPANIB TABLETS.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Pazaopanib Tablets</h5>
+                    <h4>Pazeqol 400</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/400 Mg Pazonat 400 Pazopanib Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Pazopanib Tablets</h5>
+                    <h4>Pazonat 400</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/5 Mg VORTIXET-5 VORTIOXETINE HYDROBROMIDE TABLETS.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Vortioxetine Hydrobromide</h5>
+                    <h4>Vortixet 5</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/HEPA-HEALTH TABLETS.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Hepa-Health </h5>
+                    <h4>Hepa-Health Tablets</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/160 Mg TGR FENOFIBRATE IP TABLETS.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Fenofibrate IP</h5>
+                    <h4>TGR 160</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/ACYLAB-MR Aceclofenac, Paracetamol & Chlorzoxazone Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Aceclofenac, Paracetamol & Chlorzoxazone</h5>
+                    <h4>Acylab-MR</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Zeldinac-MR Diclofenac Potassium, Paracetamol and Chlorzoxazone Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5> Diclofenac Potassium, Paracetamol and Chlorzoxazone</h5>
+                    <h4>Zeldinac-MR</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/100mg Gabanyl NT Gabapentin And Nortriptyline Tablet.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Gabapentin And Nortriptyline</h5>
+                    <h4>Gabanyl NT</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Lopimune Lopinavir & Ritonavir IP Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Lopinavir & Ritonavir IP</h5>
+                    <h4>Lopimune </h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Acebrophylline & N-Acetylcysteine Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Acebrophylline & N-Acetylcysteine</h5>
+                    <h4>Broncofil N</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/SITAGLIPTIN-TRIO Dapagliflozin, Sitagliptin & Metformin Hydrochloride (ER) Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Dapagliflozin, Sitagliptin & Metformin Hydrochloride</h5>
+                    <h4>Sitagliptin Trio</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/20 Mg Zipeen-20 Ziprasidone Capsules.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Ziprasidone Capsules</h5>
+                    <h4>Zipeen-20</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/200 Mg Rinhib Ribavirin USP Capsules.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Ribavirin USP Capsules</h5>
+                    <h4>Rinhib 200</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+            <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Metronidazole IP Gel.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Metronidazole IP Gel</h5>
+                    <h4>Metrogyl Gel</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/20 Mg Atorvastatin Clopidogrel Bisulphate and aspirin Capsules.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Atorvastatin Clopidogrel Bisulphate and aspirin Capsules</h5>
+                    <h4>Depllat cv</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/ATR-F Atrovastatin & Fenofibrate Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Atrovastatin & Fenofibrate Tablets</h5>
+                    <h4>ATR-F</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/200mg Acebrophylline Tablet.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Acebrophylline Tablet</h5>
+                    <h4>Acebrophylline Tablet</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/560mg Arteheal L Artemether And Lumefantrine Tablet.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Artemether And Lumefantrine</h5>
+                    <h4>Arteheal L</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/800 Mg ZEFRETOL Eslicarbazepine Acetate IP Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Eslicarbazepine Acetate IP </h5>
+                    <h4>Zefritol 800</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/400 Mg BONITAR Bosutinib Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Bosutinib Tablets</h5>
+                    <h4>Bonitar 400</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Heplofit L-Ornithine L-Aspartate Sachets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>L-Ornithine L-Aspartate Sachets</h5>
+                    <h4>Heplofit</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/7.5 Mg Fondazest 7.5 Fondaparinux Sodium USP Injection.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Fondaparinux Sodium USP Injection</h5>
+                    <h4>Fondazest 7.5</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Renvorab-ON Rabeprazole sodium and Ondansetron Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Rabeprazole sodium and Ondansetron</h5>
+                    <h4>Renvorab-ON</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Etolyte-P Etoricoxib & Paracetamol Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Etoricoxib & Paracetamol Tablets</h5>
+                    <h4>Etolyte-P</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Boswellia Serrata Extract, Cissus quadrangularis Extract with Hyaluronic acid and Piperine.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Boswellia Serrata Extract, Cissus quadrangularis Extract with Hyaluronic acid and Piperine</h5>
+                    <h4>Cartinirest-C2 Plus</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Arzep Azelastine Hydrocchloride Nasal Spray.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Azelastine Hydrocchloride Nasal Spray</h5>
+                    <h4>Arzep Nasal Spray</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/ATR-5 Atorvastatin IP Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Atorvastatin IP</h5>
+                    <h4>ATR-5</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/CORALMIN 500MG TABLETS.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Coral Calcium and Vitamin D3</h5>
+                    <h4>Coralmin 500</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Orafast Choline Salicylate & Lignocaine Hydrochloride gel.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Choline Salicylate & Lignocaine Hydrochloride gel</h5>
+                    <h4>Ora-fast</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/AMLOKIND - L Amlodipine & Losartan Potassium IP Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Amlodipine & Losartan Potassium IP</h5>
+                    <h4>Amlokind-L</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/Alcinac-SPAS Drotaverine Hydrochloride & Aceclofenac Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Drotaverine Hydrochloride & Aceclofenac</h5>
+                    <h4>Alcinac-SPAS</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/10 mg Serowel-10 Serratiopeptidase EC IP Tablets.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Serratiopeptidase EC IP</h5>
+                    <h4>Serowel-10</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/FLANIL FLUNIXIN INJECTION.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5> Flunixin Injection</h5>
+                    <h4>Flanil Injection</h4>
+                    <button>View Details</button>
+                </div>
+            </div>
+             <div class="MedicineCards">
+                <div ><img src="../images/Pharmaceutical/600MG OPTANOL-OD Oxaceprol SR Capsules.jpg"></div>
+                <div class="MedicineContent">
+                    <p>Pharmaceutical Tablets</p>
+                    <h5>Oxaceprol SR Capsules</h5>
+                    <h4>Optanol OD</h4>
                     <button>View Details</button>
                 </div>
             </div>
