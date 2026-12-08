@@ -135,3 +135,51 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+// Search
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("medicineSearchInput");
+    const searchBtn = document.getElementById("searchBtn");
+
+    const container = document.getElementById("medicineCardsContainer");
+
+    const cards = container.querySelectorAll(".MedicineCards");
+
+    function searchMedicine() {
+
+        let searchValue = searchInput.value.toLowerCase().trim();
+
+        cards.forEach(function (card) {
+
+            let h4 = card.querySelector("h4").innerText.toLowerCase();
+            let h5 = card.querySelector("h5").innerText.toLowerCase();
+
+            if (
+                h4.includes(searchValue) ||
+                h5.includes(searchValue)
+            ) {
+                card.style.display = "block";
+            }
+            else {
+                card.style.display = "none";
+            }
+
+        });
+
+    }
+
+    // Search button click
+    searchBtn.addEventListener("click", searchMedicine);
+
+    // Enter key press
+    searchInput.addEventListener("keypress", function (event) {
+        if (event.key === "Enter") {
+            searchMedicine();
+        }
+    });
+
+});
+
+
+

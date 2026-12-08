@@ -19,16 +19,18 @@ a{
     width: 100%;
    margin: 0px;
     height: 40px;
-    background-color: #2563eb;
+    background-color: #248d91;
     color: #ffffff;
     padding: 10px;
     padding-left: 100px;
     display: flex;
-    
+    align-items: center;
+    justify-content: space-between;
+    gap:20px;
 }
 .mainNav dropdown{
      margin-left: auto;
-    display: flex;
+    /* display: flex; */
     align-items: center;
    
 }
@@ -158,6 +160,7 @@ a{
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+
     width: 100%;
     height: 80px;
     background-color: #ffffff;
@@ -184,7 +187,7 @@ a{
     font-family: poppins;
     /* line-height: 1.4; */
     letter-spacing: .3px;
-    color: #2563eb;
+    color: #036468;
     /* white-space: nowrap; */
    
 }
@@ -214,7 +217,7 @@ a{
 }
 
 .Navbar .buttonHome {
-    background-color:  #2563eb;
+    background-color:  #096a6d;
     width: 100px;
 }
 
@@ -269,7 +272,7 @@ a{
 }
 
 .dropdown-list li a:hover {
-    background:  #2563eb;
+    background:   #036468;
     color: white;
     border-radius: 5px;
 }
@@ -350,7 +353,7 @@ a{
 
 .dropdown-list li a:hover,
 .submenu-list li a:hover {
-    background-color: #2563eb;
+    background-color:  #348c8f;
     color: white;
     border-radius: 5px;
 }

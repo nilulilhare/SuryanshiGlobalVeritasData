@@ -5,9 +5,87 @@ body{
     box-sizing: border-box;
     background-color: rgb(252, 245, 245);
 }
+.BackgroundImage {
+    width: 100%;
+    min-height: 300px;
+    background:
+    linear-gradient(90deg, rgba(29, 124, 131, 0.9), rgba(0,100,95,.55)),
+    url("../images/Banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 9%;
+    overflow: hidden;
+     animation: backgroundZoom 9s ease-in-out infinite alternate;
+}
+@keyframes backgroundZoom {
+
+    from {
+        background-size: 100% 100%;
+    }
+
+    to {
+        background-size: 115% 115%;
+    }
+
+}
+.antiBannerOverlay {
+    color: #ffffff;
+    animation: slideBanner 1s ease;
+}
+
+.bannerTag {
+    color:  #d1b216;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.antiBannerOverlay h1 {
+    font-size: 58px;
+    margin: 15px 0;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.antiBannerOverlay h1 span {
+    color:  #d1b216;
+}
+
+.antiBannerOverlay p {
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.bannerLine {
+    width: 100px;
+    height: 4px;
+    background:  #d1b216;
+    margin-top: 20px;
+    border-radius: 10px;
+    animation: lineMove 2s ease-in-out infinite alternate;
+}
+
+@keyframes slideBanner {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes lineMove {
+    from { width: 60px; }
+    to { width: 180px; }
+}
+
 
 .CategoryButton{
-    margin-top: 50px;
+    margin-top: 50px;margin-bottom: 15px;
     border-radius: 20px;
     color: #ffffff;
     background-color: #aaa11d;
@@ -67,18 +145,18 @@ body{
     margin: 80px;
     gap: 15px 22px;
 
-    padding: 30px;
-
+    padding: 25px;
+  
     box-sizing: border-box;
     background-color:  rgb(242, 243, 243);
     border-radius: 30px;
 }
 .MedicineCards{
     width: 250px;
-    height: 380px;
+    height: 365px;
     background-color:  #ffffff;
     margin-left: 15px;
-    border-radius: 20px;
+    border-radius: 15px;
     overflow: hidden;
       box-shadow: 0 4px 15px  black;
        transition: all 0.4s ease;
@@ -88,11 +166,11 @@ body{
 .MedicineCards:hover{
     border: 1px solid #eedf13;
      
-   background: linear-gradient(
-    to right,  #a9cdce 50%,
-                lightgray
-   );
-   color: #ffffff;
+   /* background: linear-gradient(
+    to right,  lightgray 50%,
+                rgb(252, 252, 195)
+   ); */
+  
 
 }
 /* Click karne par chhota */
@@ -105,14 +183,14 @@ body{
     height: 170px;
     object-fit: cover;
     overflow: hidden;
-    /* padding: 15px; */
+    padding: 15px;
     align-items: center;
    border-top-left-radius: 20px;
    border-top-right-radius: 20px;
     border: none;
     transition: all 0.6s ease-in-out;
       /* animation: backgroundZoom 3s ease-in-out infinite alternate; */
-    
+    background-color: rgb(247, 243, 243);
 }
 .MedicineCards:hover img{
 transform: scale(1.1);
@@ -121,15 +199,17 @@ transform: scale(1.1);
 .MedicineCards p{
     font-family: roboto;
     font-size: 14px;
-    line-height: 1.3;
+    line-height: 1.7;
     color: #777;
    padding-left: 10px;
+   padding-top: 8px;
 }
 
 .MedicineCards h4{
     font-family: poppins;
-    line-height: 1.2;
-    padding-left: 10px;
+    line-height: 1.5;
+    /* padding-left: 10px; */
+    padding:10px;
     color: #036468;
 }
 .MedicineCards:hover h4{
@@ -138,13 +218,13 @@ transform: scale(1.1);
 
 .MedicineCards h5{
      font-family: poppins;
-    line-height: 1.2;
+    line-height: 1.5;
     padding-left: 10px;
     color: #afa621;
 
 }
 .MedicineCards:hover h5{
-    color: #ffffff;
+    color: #036468;
 }
 
 
@@ -155,6 +235,7 @@ transform: scale(1.1);
     background-color: #036468;
     color: #ffffff;
    padding: 10px;
+   margin-top: 20px;
    margin-left: 35px;
  
 }
