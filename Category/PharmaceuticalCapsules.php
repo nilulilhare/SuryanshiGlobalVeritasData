@@ -11,8 +11,42 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
       <link rel="stylesheet" href="Anti Cancer Medicine.css">
+      <link rel="stylesheet" href="../Navbar/Navbar.css">
+      <link rel="stylesheet" href="../Footer/Footer.css">
 </head>
 <body>
+     <?php include('../Navbar/Navbar.php'); ?>
+
+<!--Pharmaceutical Capsules Banner -->
+<section class="BackgroundImage">
+    <div class="antiBannerOverlay">
+        <span class="bannerTag">OUR MEDICINE COLLECTION</span>
+        <h1>Pharmaceutical<span>Capsules</span></h1>
+        <p>Explore our pharmaceutical product collection</p>
+        <div class="bannerLine"></div>
+    </div>
+</section>
+
+    <section>
+         <center>
+        <div  class="inputText">
+        <button class="CategoryButton">Pharmaceutical Capsules</button><br>
+        <p >
+          Explore our comprehensive range of anti-viral pharmaceutical products designed to support the
+           treatment and<br> management of various viral infections. We offer quality-focused pharmaceutical formulations sourced 
+          from trusted manufacturers,<br> with a commitment to safety, reliability, and healthcare excellence.
+
+           
+        </p>
+
+        <button class="buttonCategoryMedicine"> Find the right medicine for better health</button><br>
+        <input type="text"   id="medicineSearchInput"
+        placeholder="Search medicines..."  class="inputText" >&nbsp;
+        <button class="searchMedicineButton" id="searchBtn"><i class="bi bi-search"></i>&nbsp;Search</button>
+</div>
+        </center>
+
+    
         <div class="medicineCardsContainer" id="medicineCardsContainer">
             <div class="MedicineCards">
                 <div ><img src="../images/PharmaceuticalCapsules/HYDROXYQUINE Hydroxychloroquine Sulphate Tablets 200MG.jpg"></div>
@@ -1184,10 +1218,14 @@
             </div>
            
 </div>
-
+</section>
 <!-- Pagination -->
 
     <div class="pagination" id="pagination"></div>  
+     <!-- Footer Call -->
+      <?php
+        include('../Footer/Footer.php');
+     ?>
     
     <script src="AntiCancer.js"></script>
     

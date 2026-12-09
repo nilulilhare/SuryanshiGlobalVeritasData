@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pharmaceutical Medicine</title>
+    <title>Erectile Dysfunction</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
@@ -11,8 +11,42 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
       <link rel="stylesheet" href="Anti Cancer Medicine.css">
+      <link rel="stylesheet" href="../Navbar/Navbar.css">
+      <link rel="stylesheet" href="../Footer/Footer.css">
 </head>
 <body>
+     <?php include('../Navbar/Navbar.php'); ?>
+
+<!--Diabetes Banner -->
+<section class="BackgroundImage">
+    <div class="antiBannerOverlay">
+        <span class="bannerTag">OUR MEDICINE COLLECTION</span>
+        <h1> Erectile <span>Dysfunction</span></h1>
+        <p>Explore our pharmaceutical product collection</p>
+        <div class="bannerLine"></div>
+    </div>
+</section>
+
+    <section>
+         <center>
+        <div  class="inputText">
+        <button class="CategoryButton">Erectile Dysfunction</button><br>
+        <p >
+          Explore our comprehensive range of anti-viral pharmaceutical products designed to support the
+           treatment and<br> management of various viral infections. We offer quality-focused pharmaceutical formulations sourced 
+          from trusted manufacturers,<br> with a commitment to safety, reliability, and healthcare excellence.
+
+           
+        </p>
+
+        <button class="buttonCategoryMedicine"> Find the right medicine for better health</button><br>
+        <input type="text"   id="medicineSearchInput"
+        placeholder="Search medicines..."  class="inputText" >&nbsp;
+        <button class="searchMedicineButton" id="searchBtn"><i class="bi bi-search"></i>&nbsp;Search</button>
+</div>
+        </center>
+
+
 
     <div class="medicineCardsContainer" id="medicineCardsContainer">
             <div class="MedicineCards">
@@ -683,10 +717,14 @@
             </div>
            
 </div>
-
+</section>
 <!-- Pagination -->
 
     <div class="pagination" id="pagination"></div>  
+     <!-- Footer Call -->
+      <?php
+        include('../Footer/Footer.php');
+     ?>
     
     <script src="AntiCancer.js"></script>
 </body>
